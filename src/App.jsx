@@ -1,8 +1,9 @@
+import HolaMundo from "./components/HolaMundo"
 
 function App() {
 
   return (
-    <h1>Hello</h1>
+    <HolaMundo/>
   )
 }
 
