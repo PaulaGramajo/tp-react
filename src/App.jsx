@@ -3,7 +3,7 @@ import HolaMundo from "./components/HolaMundo"
 function App() {
 
   return (
-    <HolaMundo/>
+    <HolaMundo mensaje = 'my friend'/>
   )
 }
 
