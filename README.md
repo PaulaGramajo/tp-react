@@ -6,6 +6,7 @@ Este proyecto es una introducción a **React**, enfocado en el uso de **componen
 - Comprender la estructura básica de un proyecto en React.
 - Crear y reutilizar **componentes**.
 - Pasar información entre componentes usando **props**.
+- Agregar una variable de estado a tu componente usando **useState**.
 
 ## 🛠 Tecnologías utilizadas
 - [React](https://react.dev/) (creado con [Vite](https://vitejs.dev/) o Create React App)
